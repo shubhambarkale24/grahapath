@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GrahaPath – exam and career timing from your birth chart</title>
+<meta name="description" content="Free Vedic birth chart with a 24-month exam and career timing map for UPSC, MPSC and other competitive-exam aspirants, in English and Marathi. Fixed prices, no fear-selling.">
+<meta property="og:title" content="GrahaPath – exam and career timing from your birth chart">
+<meta property="og:description" content="Free Vedic birth chart with a 24-month exam and career timing map, in English and Marathi.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#6d1330">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%236d1330'/%3E%3Cpath d='M7 7h26v26H7zM7 7l26 26M33 7L7 33M20 7l13 13-13 13L7 20z' fill='none' stroke='%23f2b229' stroke-width='2.4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700&family=Tiro+Devanagari+Marathi&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#140a0d);--ink:light-dark(#22161a,#f6ede9);--muted:light-dark(#6e5c61,#c7b5b9);--line:light-dark(#ecdfe2,#3a262c);--maroon:light-dark(#6d1330,#3e0c1c);--cream:#fff6ec;--gold:#f2b229;--card:light-dark(#ffffff,#1d1015);--tint:light-dark(#fff4dc,#241710);--care:light-dark(#e0a48c,#8f4632);--steady:light-dark(#e6d6be,#4a3d33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Mukta',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Tiro Devanagari Marathi','Mukta',Georgia,serif;font-weight:400;line-height:1.08;margin:0 0 .45em}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(28px,3.4vw,40px)}h3{font-size:22px}
+p{margin:0 0 1em;max-width:68ch}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+a{color:inherit}button,input,select,textarea{font:inherit;font-size:16px;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.scroll{overflow-x:auto}
+.muted{color:var(--muted)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:14px}}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--maroon);color:var(--cream);border-bottom:1px solid rgb(255 255 255/.12)}
+header .wrap{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding-block:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-inline-end:auto}
+.brand b{font:400 24px 'Tiro Devanagari Marathi',Georgia,serif}.brand span{color:var(--gold);font-size:15px}
+nav{display:flex;gap:4px;order:3;flex-basis:100%}nav a{text-decoration:none;padding:10px 12px;border-radius:8px;white-space:nowrap}nav a:hover{background:rgb(255 255 255/.1)}
+.lang{display:flex;border:1px solid rgb(255 255 255/.35);border-radius:999px;padding:3px}
+.lang button{border:0;background:none;padding:8px 14px;border-radius:999px;min-height:44px;cursor:pointer;color:var(--cream)}
+.lang button[aria-pressed=true]{background:var(--gold);color:#3a0a18;font-weight:700}
+@media(min-width:900px){header{position:sticky;top:0;z-index:5}nav{order:0;flex-basis:auto}}
+</style>
+<header class="band" style="padding-block:0">
+  <div class="wrap">
+    <a class="brand" href="#top"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" fill="none" stroke="#f2b229" stroke-width="2"/><path d="M2 2L38 38M38 2L2 38M20 2L38 20L20 38L2 20Z" fill="none" stroke="#f2b229" stroke-width="2"/></svg><b>GrahaPath</b><span lang="mr">ग्रहपथ</span></a>
+    <nav class="scroll" aria-label="Sections"><a href="#chart" data-t="nav_chart">Chart</a><a href="#timing" data-t="nav_timing">Timing</a><a href="#plans" data-t="nav_plans">Plans</a><a href="#promise" data-t="nav_promise">Our promise</a></nav>
+    <div class="lang" role="group" aria-label="Language"><button id="lang-en" type="button" aria-pressed="true">English</button><button id="lang-mr" type="button" aria-pressed="false" lang="mr">मराठी</button></div>
+  </div>
+</header>
+
+<style>
+.hero{background:radial-gradient(120% 90% at 85% 40%,#8a1d40 0%,var(--maroon) 60%);color:var(--cream)}
+:root[data-theme=dark] .hero{background:radial-gradient(120% 90% at 85% 40%,#57132a 0%,var(--maroon) 60%)}
+.hero .wrap{display:grid;gap:clamp(24px,4vw,56px);align-items:center}
+@media(min-width:900px){.hero .wrap{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}}
+.hero p.lede{font-size:19px;color:rgb(255 246 236/.88)}
+form.card{background:var(--card);color:var(--ink);border-radius:16px;padding:clamp(16px,2.4vw,24px);display:grid;gap:14px;box-shadow:0 18px 40px rgb(0 0 0/.25)}
+.grid2{display:grid;gap:14px}@media(min-width:520px){.grid2{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+label{display:grid;gap:4px;font-weight:600;font-size:15px}
+input,select,textarea{width:100%;min-height:48px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.check{display:flex;align-items:center;gap:10px;font-weight:400}.check input{width:22px;min-height:22px;accent-color:var(--maroon)}
+.btn{min-height:48px;border:0;border-radius:10px;padding:12px 20px;background:var(--gold);color:#3a0a18;font-weight:700;cursor:pointer}
+.btn.ghost{background:none;border:1px solid var(--line);color:var(--ink);font-weight:600}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.small{font-size:14px;margin:0}
+.chartbox{display:grid;justify-items:center;gap:10px;text-align:center}
+#kundli{width:min(100%,480px)}.chartbox svg{width:100%;height:auto;display:block}
+.k-line{stroke:var(--gold);stroke-width:1.6;fill:none}.k-sign{fill:#f2cf7a;font-size:13px}.k-pl{fill:var(--cream)}.k-asc{fill:var(--gold);font-weight:700}
+#status{color:var(--gold);font-weight:600}
+</style>
+<section class="band hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1 data-t="hero_title">Exam and career timing from your birth chart</h1>
+      <p class="lede" data-t="hero_lede">For UPSC, MPSC and other competitive-exam aspirants: accurate Vedic calculations, a 24-month timing map and practical remedies, at fixed prices and with no fear-selling.</p>
+      <form class="card" id="birth" novalidate>
+        <label><span data-t="f_name">Name (optional)</span><input id="name" autocomplete="name" maxlength="60"></label>
+        <div class="grid2">
+          <label><span data-t="f_dob">Date of birth</span><input id="dob" type="date" required min="1900-01-01" max="2100-12-31"></label>
+          <label><span data-t="f_tob">Time of birth</span><input id="tob" type="time" required></label>
+        </div>
+        <label class="check"><input id="notime" type="checkbox"><span data-t="f_notime">I don't know my birth time</span></label>
+        <div class="grid2">
+          <label><span data-t="f_place">Place of birth</span><select id="place"></select></label>
+          <label><span data-t="f_exam">Target exam</span><select id="exam"><option value="upsc" data-t="ex_upsc">UPSC Civil Services</option><option value="mpsc" data-t="ex_mpsc">MPSC Rajyaseva</option><option value="state" data-t="ex_state">Other state PSC</option><option value="ssc" data-t="ex_ssc">SSC or banking</option><option value="none" data-t="ex_none">Not preparing for an exam</option></select></label>
+        </div>
+        <div class="grid2" id="coords" hidden>
+          <label><span data-t="f_lat">Latitude (°N)</span><input id="lat" type="number" step="0.0001" min="-90" max="90" inputmode="decimal"></label>
+          <label><span data-t="f_lon">Longitude (°E)</span><input id="lon" type="number" step="0.0001" min="-180" max="180" inputmode="decimal"></label>
+          <label><span data-t="f_tz">UTC offset (hours)</span><input id="tz" type="number" step="0.25" min="-12" max="14" value="5.5" inputmode="decimal"></label>
+        </div>
+        <div class="row"><button class="btn" type="submit" data-t="f_go">Show my chart</button><button class="btn ghost" type="button" id="forget" data-t="f_forget">Forget my details</button></div>
+        <p class="small muted" data-t="f_private">Calculated and saved only in this browser. Your birth details are not sent anywhere unless you ask the AI a question.</p>
+        <p class="small" id="status" role="status"></p>
+      </form>
+    </div>
+    <figure class="chartbox" style="margin:0">
+      <div id="kundli" aria-live="polite"></div>
+      <figcaption><b id="cap-who"></b><br><span class="small" data-t="cap_note">North Indian style; house 1 (top) is your Lagna, numbers are signs.</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<style>
+.tiles{display:flex;flex-wrap:wrap;gap:12px;margin-block:8px 28px}
+.tile{flex:1 1 150px;border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
+.tile small{display:block;color:var(--muted);font-size:14px}.tile b{display:block;font-size:22px;line-height:1.2;margin-top:2px}.tile span{font-size:14px;color:var(--muted)}
+table{width:100%;border-collapse:collapse}th,td{text-align:start;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:14px;color:var(--muted);font-weight:600}
+.tag{display:inline-block;font-size:13px;padding:1px 8px;border-radius:999px;background:var(--tint);margin:1px 4px 1px 0}
+</style>
+<section class="band" id="chart">
+  <div class="wrap">
+    <h2 data-t="r_title">Your chart at a glance</h2>
+    <div class="tiles" id="tiles"></div>
+    <div class="scroll"><table id="ptable"><thead><tr><th data-t="th_planet">Planet</th><th data-t="th_sign">Sign and degree</th><th data-t="th_house">House</th><th data-t="th_nak">Nakshatra (pada)</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<style>
+.timing{background:var(--tint)}
+.strip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px 4px;margin:18px 0 6px}
+@media(min-width:600px){.strip{grid-template-columns:repeat(12,minmax(0,1fr))}}
+@media(min-width:1200px){.strip{grid-template-columns:repeat(24,minmax(0,1fr))}}
+.cell{display:grid;gap:2px;text-align:center;font-size:13px;line-height:1.25;background:none;border:0;padding:0;color:inherit;cursor:pointer}
+.cell i{display:block;height:40px;border-radius:6px;position:relative}
+.cell small{font-size:13px;color:var(--muted);min-height:1.25em}
+.cell[aria-pressed=true] i{box-shadow:0 0 0 3px var(--ink)}
+#m-detail{min-height:3em;margin:10px 0 4px}
+.cell i.strong{background:var(--gold)}.cell i.steady{background:var(--steady)}.cell i.gentle{background:var(--care)}
+.cell i.exam::after{content:"";position:absolute;top:6px;right:6px;width:10px;height:10px;border-radius:50%;background:var(--maroon);border:2px solid var(--cream)}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--muted);margin-bottom:6px}.legend i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-inline-end:6px}
+.bars{display:grid;gap:8px;margin-top:22px}
+.bar{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:10px;align-items:center;font-size:14px}
+.seg{display:flex;height:34px;border-radius:8px;overflow:hidden;background:var(--card)}
+.seg span{display:block;line-height:34px;padding-inline:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13px;border-inline-end:2px solid var(--tint)}.seg span:empty{padding:0}
+.seg span:nth-child(odd){background:var(--steady)}.seg span:nth-child(even){background:var(--card)}
+.cols{display:grid;gap:28px;margin-top:32px}@media(min-width:900px){.cols{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.cols ul{padding-inline-start:1.1em;margin:0}.cols li{margin-bottom:.6em}
+.rem{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));margin-top:12px}
+.rem article{background:var(--card);border-radius:14px;padding:16px}.rem h3{margin-bottom:.3em}.rem p{font-size:15px;margin:.2em 0}.rem b{font-weight:600}
+</style>
+<section class="band timing" id="timing">
+  <div class="wrap">
+    <h2 id="tm-title"></h2>
+    <p class="muted" data-t="tm_sub">Your next 24 months, scored from Jupiter, Saturn and Rahu transits and your dasha periods.</p>
+    <div class="legend"><span><i style="background:var(--gold)"></i><span data-t="lv_strong">Strong window</span></span><span><i style="background:var(--steady)"></i><span data-t="lv_steady">Steady</span></span><span><i style="background:var(--care)"></i><span data-t="lv_gentle">Go gently</span></span><span data-t="tap">Tap a month to see why.</span></div>
+    <div class="strip" id="strip"></div>
+    <p class="small" id="m-detail" aria-live="polite"></p>
+    <p class="small muted" id="exam-note"></p>
+    <div class="bars" id="bars"></div>
+    <p class="small muted" style="margin-top:8px" data-t="bars_note">Bars show the sign each slow planet is in and the house (H) of your chart it activates; the last row is your dasha sub-period.</p>
+    <div class="cols">
+      <div><h3 data-t="rd_strengths">Career and exam strengths</h3><ul id="r-str"></ul></div>
+      <div><h3 data-t="rd_timing">Timing for the next 24 months</h3><ul id="r-tim"></ul></div>
+    </div>
+    <h3 style="margin-top:28px" data-t="rd_remedies">Remedies that work with your chart</h3>
+    <div class="rem" id="r-rem"></div>
+    <ul class="small muted" id="r-notes" style="margin-top:14px;padding-inline-start:1.1em"></ul>
+    <div class="row" style="margin-top:12px"><button class="btn ghost" type="button" id="copy" data-t="copy">Copy my reading</button><span class="small muted" id="copy-msg" role="status"></span></div>
+  </div>
+</section>
+
+<style>
+#ask .wrap{display:grid;gap:14px}#ask .wrap>*{max-width:860px}
+textarea{min-height:110px;resize:vertical}
+#ai-out{white-space:pre-wrap;background:var(--tint);border-radius:14px;padding:16px;min-height:3em}
+#ai-out:empty{display:none}
+.chip{min-height:44px;border:1px solid var(--line);border-radius:999px;background:var(--card);padding:8px 14px;cursor:pointer;text-align:start}
+</style>
+<section class="band" id="ask" hidden>
+  <div class="wrap">
+    <h2 data-t="ask_title">Ask a question</h2>
+    <p class="muted" data-t="ask_lede">Get a written answer based on your chart, in English or Marathi.</p>
+    <div id="ask-ready">
+      <div class="row" id="chips" style="margin-bottom:12px"></div>
+      <label><span class="small muted" data-t="ask_privacy">Your chart details are sent to Claude to write the answer.</span><textarea id="q" maxlength="500" data-ph="ask_ph"></textarea></label>
+      <div class="row" style="margin-top:10px"><button class="btn" type="button" id="ask-go" data-t="ask_go">Get an AI answer</button></div>
+    </div>
+    <div id="ai-out" aria-live="polite"></div>
+  </div>
+</section>
+
+<style>
+.plans{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));margin-top:18px}
+.plan{border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:8px;background:var(--card)}
+.plan.hi{background:var(--maroon);color:var(--cream);border-color:var(--maroon)}
+.plan h3{font-size:20px;margin:0}.price{font-size:30px;font-weight:700;line-height:1}.price small{font-size:15px;font-weight:400}
+.plan p{font-size:15px;margin:0;flex:1}.plan .btn{text-align:center;text-decoration:none;display:block}
+.plan .note{font-size:13px;color:var(--gold);font-weight:700}
+</style>
+<section class="band" id="plans" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <h2 data-t="pl_title">Plans</h2>
+    <p class="muted" data-t="pl_lede">Fixed prices, inclusive of GST. No per-minute meter.</p>
+    <div class="plans" id="plan-list"></div>
+    <p class="small muted" style="margin-top:12px" data-t="proto">Prototype: payments are not enabled yet.</p>
+  </div>
+</section>
+
+<style>
+.promise{background:var(--maroon);color:var(--cream)}
+.promise .grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));margin-top:14px}
+.promise h3{color:var(--gold);font-size:21px}.promise p{color:rgb(255 246 236/.88);font-size:16px}
+footer{padding-top:24px;font-size:14px;color:var(--muted)}footer p{max-width:90ch}
+</style>
+<section class="band promise" id="promise">
+  <div class="wrap">
+    <h2 data-t="pr_title">Our promise</h2>
+    <div class="grid">
+      <div><h3 data-t="pr1h">Fixed prices</h3><p data-t="pr1p">You see the price before you pay. No wallet, no per-minute meter.</p></div>
+      <div><h3 data-t="pr2h">No fear-selling</h3><p data-t="pr2p">We never predict failure, illness or disaster, and never push gemstones or pujas.</p></div>
+      <div><h3 data-t="pr3h">Your data stays yours</h3><p data-t="pr3p">Charts are calculated in your browser. We do not sell or share birth details.</p></div>
+      <div><h3 data-t="pr4h">Real help when you need it</h3><p data-t="pr4p">Exam stress is real. Tele-MANAS, the government helpline, is free and open 24×7 on 14416.</p></div>
+    </div>
+  </div>
+</section>
+<footer class="band" style="padding-top:24px">
+  <div class="wrap">
+    <p data-t="foot1">GrahaPath is a working prototype. Astrology here is for reflection and guidance; it is not medical, legal, financial or psychological advice.</p>
+    <p data-t="foot2">Calculations: Lahiri ayanamsa, whole-sign houses, mean Rahu, Vimshottari dasha. Planet positions from Astronomy Engine (MIT licence), checked against Swiss Ephemeris to within one arcminute.</p>
+  </div>
+</footer>
+
+<script src="astronomy.min.js"></script>
+<script src="engine.js"></script>
+<script src="core.js"></script>
+<script src="config.js"></script>
+<script>
+{
+const $ = (s, r = document) => r.querySelector(s);
+const escA = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const D = s => lang === 'mr' ? String(s).replace(/[0-9]/g, d => '०१२३४५६७८९'[d]) : String(s);
+const esc = s => escA(D(s));
+const CFG = window.GP_CONFIG || {}; // set in config.js on the hosted site
+const WHATSAPP = String(CFG.whatsapp || '').replace(/\D/g, '');
+
+const PLACES = [
+  ['m', 'Mumbai', 'मुंबई', 19.076, 72.877], ['m', 'Thane', 'ठाणे', 19.218, 72.978], ['m', 'Navi Mumbai', 'नवी मुंबई', 19.033, 73.03], ['m', 'Kalyan', 'कल्याण', 19.243, 73.13],
+  ['m', 'Vasai-Virar', 'वसई-विरार', 19.391, 72.839], ['m', 'Palghar', 'पालघर', 19.697, 72.765], ['m', 'Alibag (Raigad)', 'अलिबाग (रायगड)', 18.641, 72.872], ['m', 'Ratnagiri', 'रत्नागिरी', 16.99, 73.312],
+  ['m', 'Oros (Sindhudurg)', 'ओरोस (सिंधुदुर्ग)', 16.11, 73.69], ['m', 'Pune', 'पुणे', 18.52, 73.857], ['m', 'Pimpri-Chinchwad', 'पिंपरी-चिंचवड', 18.629, 73.8], ['m', 'Baramati', 'बारामती', 18.151, 74.577],
+  ['m', 'Satara', 'सातारा', 17.68, 74.018], ['m', 'Sangli', 'सांगली', 16.852, 74.581], ['m', 'Kolhapur', 'कोल्हापूर', 16.705, 74.243], ['m', 'Ichalkaranji', 'इचलकरंजी', 16.691, 74.46],
+  ['m', 'Solapur', 'सोलापूर', 17.66, 75.906], ['m', 'Pandharpur', 'पंढरपूर', 17.677, 75.331], ['m', 'Nashik', 'नाशिक', 19.998, 73.79], ['m', 'Malegaon', 'मालेगाव', 20.55, 74.53],
+  ['m', 'Ahilyanagar (Ahmednagar)', 'अहिल्यानगर (अहमदनगर)', 19.095, 74.749], ['m', 'Shirdi', 'शिर्डी', 19.766, 74.477], ['m', 'Dhule', 'धुळे', 20.903, 74.775], ['m', 'Nandurbar', 'नंदुरबार', 21.366, 74.24],
+  ['m', 'Jalgaon', 'जळगाव', 21.004, 75.563], ['m', 'Chhatrapati Sambhajinagar', 'छत्रपती संभाजीनगर', 19.877, 75.343], ['m', 'Jalna', 'जालना', 19.841, 75.886], ['m', 'Beed', 'बीड', 18.989, 75.76],
+  ['m', 'Latur', 'लातूर', 18.408, 76.576], ['m', 'Dharashiv (Osmanabad)', 'धाराशिव (उस्मानाबाद)', 18.186, 76.042], ['m', 'Nanded', 'नांदेड', 19.138, 77.321], ['m', 'Parbhani', 'परभणी', 19.268, 76.77],
+  ['m', 'Hingoli', 'हिंगोली', 19.718, 77.149], ['m', 'Buldhana', 'बुलढाणा', 20.531, 76.184], ['m', 'Akola', 'अकोला', 20.702, 77.008], ['m', 'Washim', 'वाशिम', 20.111, 77.133],
+  ['m', 'Amravati', 'अमरावती', 20.937, 77.779], ['m', 'Yavatmal', 'यवतमाळ', 20.389, 78.12], ['m', 'Arni', 'आर्णी', 20.128, 77.928], ['m', 'Pusad', 'पुसद', 19.912, 77.578],
+  ['m', 'Wani', 'वणी', 20.055, 78.953], ['m', 'Wardha', 'वर्धा', 20.745, 78.602], ['m', 'Nagpur', 'नागपूर', 21.146, 79.088], ['m', 'Bhandara', 'भंडारा', 21.167, 79.65],
+  ['m', 'Gondia', 'गोंदिया', 21.461, 80.192], ['m', 'Chandrapur', 'चंद्रपूर', 19.962, 79.296], ['m', 'Gadchiroli', 'गडचिरोली', 20.184, 79.995],
+  ['i', 'New Delhi', 'नवी दिल्ली', 28.614, 77.209], ['i', 'Noida', 'नोएडा', 28.535, 77.391], ['i', 'Gurugram', 'गुरुग्राम', 28.459, 77.027], ['i', 'Kolkata', 'कोलकाता', 22.573, 88.364],
+  ['i', 'Chennai', 'चेन्नई', 13.083, 80.27], ['i', 'Bengaluru', 'बेंगळुरू', 12.972, 77.595], ['i', 'Hyderabad', 'हैदराबाद', 17.385, 78.487], ['i', 'Ahmedabad', 'अहमदाबाद', 23.023, 72.571],
+  ['i', 'Surat', 'सुरत', 21.17, 72.831], ['i', 'Vadodara', 'वडोदरा', 22.307, 73.181], ['i', 'Rajkot', 'राजकोट', 22.303, 70.802], ['i', 'Jaipur', 'जयपूर', 26.912, 75.787],
+  ['i', 'Jodhpur', 'जोधपूर', 26.238, 73.024], ['i', 'Udaipur', 'उदयपूर', 24.585, 73.712], ['i', 'Kota', 'कोटा', 25.213, 75.865], ['i', 'Ajmer', 'अजमेर', 26.449, 74.639],
+  ['i', 'Lucknow', 'लखनौ', 26.847, 80.947], ['i', 'Kanpur', 'कानपूर', 26.449, 80.332], ['i', 'Varanasi', 'वाराणसी', 25.318, 82.974], ['i', 'Prayagraj', 'प्रयागराज', 25.436, 81.846],
+  ['i', 'Agra', 'आग्रा', 27.177, 78.008], ['i', 'Meerut', 'मेरठ', 28.984, 77.706], ['i', 'Gorakhpur', 'गोरखपूर', 26.76, 83.373], ['i', 'Patna', 'पाटणा', 25.594, 85.138],
+  ['i', 'Ranchi', 'रांची', 23.344, 85.31], ['i', 'Jamshedpur', 'जमशेदपूर', 22.805, 86.203], ['i', 'Bhopal', 'भोपाळ', 23.26, 77.413], ['i', 'Indore', 'इंदूर', 22.72, 75.858],
+  ['i', 'Jabalpur', 'जबलपूर', 23.182, 79.987], ['i', 'Gwalior', 'ग्वाल्हेर', 26.218, 78.183], ['i', 'Raipur', 'रायपूर', 21.251, 81.63], ['i', 'Bhubaneswar', 'भुवनेश्वर', 20.296, 85.825],
+  ['i', 'Guwahati', 'गुवाहाटी', 26.144, 91.736], ['i', 'Chandigarh', 'चंदीगड', 30.734, 76.779], ['i', 'Amritsar', 'अमृतसर', 31.634, 74.872], ['i', 'Ludhiana', 'लुधियाना', 30.901, 75.857],
+  ['i', 'Dehradun', 'देहरादून', 30.317, 78.032], ['i', 'Shimla', 'शिमला', 31.105, 77.173], ['i', 'Srinagar', 'श्रीनगर', 34.084, 74.797], ['i', 'Jammu', 'जम्मू', 32.727, 74.857],
+  ['i', 'Thiruvananthapuram', 'तिरुवनंतपुरम', 8.524, 76.937], ['i', 'Kochi', 'कोची', 9.931, 76.267], ['i', 'Coimbatore', 'कोईम्बतूर', 11.017, 76.956], ['i', 'Madurai', 'मदुराई', 9.925, 78.12],
+  ['i', 'Mysuru', 'म्हैसूर', 12.296, 76.639], ['i', 'Mangaluru', 'मंगळुरू', 12.914, 74.856], ['i', 'Hubballi', 'हुबळी', 15.365, 75.124], ['i', 'Belagavi', 'बेळगाव', 15.85, 74.498],
+  ['i', 'Panaji', 'पणजी', 15.491, 73.828], ['i', 'Visakhapatnam', 'विशाखापट्टणम', 17.687, 83.218], ['i', 'Vijayawada', 'विजयवाडा', 16.506, 80.648], ['i', 'Tirupati', 'तिरुपती', 13.629, 79.419],
+  ['i', 'Warangal', 'वारंगळ', 17.969, 79.594], ['i', 'Puducherry', 'पुदुच्चेरी', 11.942, 79.808], ['i', 'Siliguri', 'सिलिगुडी', 26.727, 88.396], ['i', 'Shillong', 'शिलाँग', 25.578, 91.893]
+];
+
+const UI = {
+  en: {
+    nav_chart: 'Chart', nav_timing: 'Timing', nav_plans: 'Plans', nav_promise: 'Our promise',
+    hero_title: 'Exam and career timing from your birth chart',
+    hero_lede: 'For UPSC, MPSC and other competitive-exam aspirants: accurate Vedic calculations, a 24-month timing map and practical remedies, at fixed prices and with no fear-selling.',
+    f_name: 'Name (optional)', f_dob: 'Date of birth', f_tob: 'Time of birth', f_notime: "I don't know my birth time", f_place: 'Place of birth', f_exam: 'Target exam',
+    f_lat: 'Latitude (°N)', f_lon: 'Longitude (°E)', f_tz: 'UTC offset (hours)', f_go: 'Show my chart', f_forget: 'Forget my details',
+    f_private: 'Calculated and saved only in this browser. Your birth details are not sent anywhere unless you ask the AI a question.',
+    g_m: 'Maharashtra', g_i: 'Rest of India', g_o: 'Elsewhere', other: 'Other place: enter coordinates',
+    ex_upsc: 'UPSC Civil Services', ex_mpsc: 'MPSC Rajyaseva', ex_state: 'Other state PSC', ex_ssc: 'SSC or banking', ex_none: 'Not preparing for an exam',
+    cap_sample: 'Sample chart: born 15 Aug 2000, 6:30 AM, Pune', cap_yours: 'Your chart', cap_note: 'North Indian style; house 1 (top) is your Lagna, numbers are signs.',
+    r_title: 'Your chart at a glance', t_lagna: 'Lagna (Ascendant)', t_moon: 'Moon sign', t_nak: 'Nakshatra', t_period: 'Current period', t_sade: 'Sade Sati',
+    pada: 'pada', fromMoon: 'Birth time unknown: houses from the Moon sign', sade_now: 'Running', sade_next: 'Next from', sade_none: 'Not in the next 30 years',
+    th_planet: 'Planet', th_sign: 'Sign and degree', th_house: 'House', th_nak: 'Nakshatra (pada)', th_notes: 'Notes',
+    n_retro: 'retrograde', n_combust: 'combust', n_exalted: 'exalted', n_own: 'own sign', n_debilitated: 'debilitated',
+    tm_best: 'Best window: ', tm_light: 'Lighter stretch: ', tm_steady: 'A steady two years ahead',
+    tm_sub: 'Your next 24 months, scored from Jupiter, Saturn and Rahu transits and your dasha periods.',
+    lv_strong: 'Strong window', lv_steady: 'Steady', lv_gentle: 'Go gently', b_Saturn: 'Saturn', b_Jupiter: 'Jupiter', b_Rahu: 'Rahu', b_dasha: 'Antardasha', house: 'house',
+    hAbbr: 'H', tap: 'Tap a month to see why.', md_plus: 'Helping: ', md_minus: 'Asking for care: ', md_none: 'No major transit or dasha influence this month.',
+    bars_note: 'Bars show the sign each slow planet is in and the house (H) of your chart it activates; the last row is your dasha sub-period.',
+    exam_upsc: 'Dots mark UPSC CSE 2027: prelims on 23 May and mains from 20 Aug (UPSC calendar).',
+    rd_strengths: 'Career and exam strengths', rd_timing: 'Timing for the next 24 months', rd_remedies: 'Remedies that work with your chart',
+    rm_habit: 'Daily habit', rm_mantra: 'Mantra', rm_give: 'Offering', copy: 'Copy my reading', copied: 'Copied', copyFail: 'Copying is not allowed here',
+    ask_title: 'Ask a question', ask_lede: 'Get a written answer based on your chart, in English or Marathi.', ask_ph: 'Type your question',
+    chips: ['Which attempt year suits me best?', 'UPSC or MPSC: which suits my chart?', 'How can I handle exam stress better?'],
+    ask_go: 'Get an AI answer', ask_off: 'AI answers work when this page is open in Claude while you are signed in. The reading above works for everyone.',
+    ask_privacy: 'Your chart details are sent to Claude to write the answer.', thinking: 'Reading your chart…', aiBusy: 'Too many questions right now. Please try again in a minute.', aiError: 'Could not get an answer. Please try again.',
+    pl_title: 'Plans', pl_lede: 'Fixed prices, inclusive of GST. No per-minute meter.', proto: 'Prototype: payments are not enabled yet.',
+    cta_wa: 'Pre-book on WhatsApp', cta_soon: 'Payments open soon', cta_free: 'Use it now', per_year: '/year', each: 'each', rec: 'Recommended',
+    pr_title: 'Our promise', pr1h: 'Fixed prices', pr1p: 'You see the price before you pay. No wallet, no per-minute meter.',
+    pr2h: 'No fear-selling', pr2p: 'We never predict failure, illness or disaster, and never push gemstones or pujas.',
+    pr3h: 'Your data stays yours', pr3p: 'Charts are calculated in your browser. We do not sell or share birth details.',
+    pr4h: 'Real help when you need it', pr4p: 'Exam stress is real. Tele-MANAS, the government helpline, is free and open 24×7 on 14416.',
+    foot1: 'GrahaPath is a working prototype. Astrology here is for reflection and guidance; it is not medical, legal, financial or psychological advice.',
+    foot2: 'Calculations: Lahiri ayanamsa, whole-sign houses, mean Rahu, Vimshottari dasha. Planet positions from Astronomy Engine (MIT licence), checked against Swiss Ephemeris to within one arcminute.',
+    err_lib: 'The calculation library did not load. Check your connection and reload the page.', err_input: 'Please enter a valid date, time and place.', done: 'Chart ready.'
+  },
+  mr: {
+    nav_chart: 'कुंडली', nav_timing: 'वेळ', nav_plans: 'योजना', nav_promise: 'आमचे वचन',
+    hero_title: 'तुमच्या कुंडलीतून परीक्षा आणि करिअरची योग्य वेळ',
+    hero_lede: 'UPSC, MPSC आणि इतर स्पर्धा परीक्षार्थींसाठी: अचूक वैदिक गणना, पुढील २४ महिन्यांचा वेळ-नकाशा आणि व्यवहार्य उपाय, ठरलेल्या किमतीत आणि भीती न दाखवता.',
+    f_name: 'नाव (ऐच्छिक)', f_dob: 'जन्मतारीख', f_tob: 'जन्मवेळ', f_notime: 'मला जन्मवेळ माहीत नाही', f_place: 'जन्मस्थान', f_exam: 'लक्ष्य परीक्षा',
+    f_lat: 'अक्षांश (°उ)', f_lon: 'रेखांश (°पू)', f_tz: 'UTC फरक (तास)', f_go: 'माझी कुंडली दाखवा', f_forget: 'माझे तपशील विसरा',
+    f_private: 'गणना आणि साठवण फक्त याच ब्राउझरमध्ये होते. AI ला प्रश्न विचारल्याशिवाय तुमचे जन्मतपशील कुठेही पाठवले जात नाहीत.',
+    g_m: 'महाराष्ट्र', g_i: 'भारतातील इतर शहरे', g_o: 'इतर', other: 'इतर ठिकाण: अक्षांश-रेखांश भरा',
+    ex_upsc: 'UPSC नागरी सेवा', ex_mpsc: 'MPSC राज्यसेवा', ex_state: 'इतर राज्य लोकसेवा आयोग', ex_ssc: 'SSC किंवा बँकिंग', ex_none: 'परीक्षेची तयारी करत नाही',
+    cap_sample: 'नमुना कुंडली: जन्म १५ ऑगस्ट २०००, सकाळी ६:३०, पुणे', cap_yours: 'तुमची कुंडली', cap_note: 'उत्तर भारतीय पद्धत; वरचे पहिले स्थान म्हणजे लग्न, अंक म्हणजे राशी.',
+    r_title: 'तुमची कुंडली थोडक्यात', t_lagna: 'लग्न', t_moon: 'चंद्र रास', t_nak: 'नक्षत्र', t_period: 'सध्याची दशा', t_sade: 'साडेसाती',
+    pada: 'चरण', fromMoon: 'जन्मवेळ माहीत नाही: स्थाने चंद्र राशीपासून', sade_now: 'सुरू आहे', sade_next: 'पुढील सुरुवात', sade_none: 'पुढील ३० वर्षांत नाही',
+    th_planet: 'ग्रह', th_sign: 'रास आणि अंश', th_house: 'स्थान', th_nak: 'नक्षत्र (चरण)', th_notes: 'टीप',
+    n_retro: 'वक्री', n_combust: 'अस्त', n_exalted: 'उच्च', n_own: 'स्वराशी', n_debilitated: 'नीच',
+    tm_best: 'सर्वात अनुकूल काळ: ', tm_light: 'तुलनेने हलका काळ: ', tm_steady: 'पुढील दोन वर्षे स्थिर',
+    tm_sub: 'गुरू, शनी, राहूचे गोचर आणि तुमच्या दशांवरून पुढील २४ महिन्यांचे गुणांकन.',
+    lv_strong: 'अनुकूल काळ', lv_steady: 'स्थिर', lv_gentle: 'सावधपणे', b_Saturn: 'शनी', b_Jupiter: 'गुरू', b_Rahu: 'राहू', b_dasha: 'अंतर्दशा', house: 'स्थान',
+    hAbbr: 'स्था.', tap: 'कारण पाहण्यासाठी महिन्यावर टॅप करा.', md_plus: 'अनुकूल: ', md_minus: 'काळजी: ', md_none: 'या महिन्यात गोचर किंवा दशेचा मोठा प्रभाव नाही.',
+    bars_note: 'पट्ट्यांमध्ये मंद ग्रह कोणत्या राशीत आहेत आणि तुमच्या कुंडलीतील कोणते स्थान (स्था.) सक्रिय करतात ते दिसते; शेवटची ओळ म्हणजे तुमची अंतर्दशा.',
+    exam_upsc: 'ठिपके UPSC नागरी सेवा 2027 दाखवतात: पूर्व परीक्षा २३ मे, मुख्य परीक्षा २० ऑगस्टपासून (UPSC वेळापत्रक).',
+    rd_strengths: 'करिअर आणि परीक्षेतील बलस्थाने', rd_timing: 'पुढील २४ महिन्यांचे नियोजन', rd_remedies: 'तुमच्या कुंडलीनुसार उपाय',
+    rm_habit: 'रोजची सवय', rm_mantra: 'मंत्र', rm_give: 'दान', copy: 'माझे भाकीत कॉपी करा', copied: 'कॉपी झाले', copyFail: 'येथे कॉपी करता येत नाही',
+    ask_title: 'प्रश्न विचारा', ask_lede: 'तुमच्या कुंडलीवर आधारित लेखी उत्तर, इंग्रजी किंवा मराठीत.', ask_ph: 'तुमचा प्रश्न लिहा',
+    chips: ['माझ्यासाठी कोणत्या वर्षीचा प्रयत्न सर्वोत्तम आहे?', 'UPSC की MPSC: माझ्या कुंडलीला काय अनुकूल आहे?', 'परीक्षेचा ताण कसा हाताळू?'],
+    ask_go: 'AI उत्तर मिळवा', ask_off: 'हे पान Claude मध्ये साइन इन करून उघडल्यास AI उत्तरे मिळतात. वरील भाकीत सर्वांसाठी उपलब्ध आहे.',
+    ask_privacy: 'उत्तर लिहिण्यासाठी तुमचे कुंडली-तपशील Claude कडे पाठवले जातात.', thinking: 'कुंडली वाचत आहे…', aiBusy: 'सध्या खूप प्रश्न आले आहेत. एका मिनिटाने पुन्हा प्रयत्न करा.', aiError: 'उत्तर मिळाले नाही. कृपया पुन्हा प्रयत्न करा.',
+    pl_title: 'योजना', pl_lede: 'GST सह ठरलेल्या किमती. मिनिटांचे मीटर नाही.', proto: 'नमुना आवृत्ती: पेमेंट अजून सुरू नाही.',
+    cta_wa: 'व्हॉट्सॲपवर आगाऊ नोंदणी', cta_soon: 'पेमेंट लवकरच सुरू', cta_free: 'आत्ता वापरा', per_year: '/वर्ष', each: 'प्रत्येकी', rec: 'शिफारस',
+    pr_title: 'आमचे वचन', pr1h: 'ठरलेल्या किमती', pr1p: 'पैसे भरण्यापूर्वी किंमत दिसते. वॉलेट नाही, मिनिटांचे मीटर नाही.',
+    pr2h: 'भीती दाखवून विक्री नाही', pr2p: 'आम्ही अपयश, आजार किंवा संकटाचे भाकीत करत नाही आणि रत्ने किंवा पूजा लादत नाही.',
+    pr3h: 'तुमचा डेटा तुमचाच', pr3p: 'कुंडलीची गणना तुमच्या ब्राउझरमध्ये होते. आम्ही जन्मतपशील विकत नाही किंवा शेअर करत नाही.',
+    pr4h: 'गरज असेल तेव्हा खरी मदत', pr4p: 'परीक्षेचा ताण खरा असतो. शासनाची टेली-मानस हेल्पलाइन १४४१६ मोफत आणि २४ तास उपलब्ध आहे.',
+    foot1: 'ग्रहपथ ही कार्यरत नमुना आवृत्ती आहे. येथील ज्योतिष केवळ चिंतन आणि मार्गदर्शनासाठी आहे; तो वैद्यकीय, कायदेशीर, आर्थिक किंवा मानसिक आरोग्याचा सल्ला नाही.',
+    foot2: 'गणना: लाहिरी अयनांश, संपूर्ण-राशी स्थाने, मध्यम राहू, विंशोत्तरी दशा. ग्रहस्थिती Astronomy Engine (MIT परवाना) वरून, स्विस एफेमेरिसशी एका कलेच्या आत पडताळलेली.',
+    err_lib: 'गणनेची लायब्ररी लोड झाली नाही. इंटरनेट तपासून पान पुन्हा उघडा.', err_input: 'कृपया योग्य तारीख, वेळ आणि ठिकाण भरा.', done: 'कुंडली तयार आहे.'
+  }
+};
+const PLANS = [
+  { id: 'free', price: '₹0', en: ['Free chart', 'Birth chart, dasha, Sade Sati and your 24-month timing map'], mr: ['मोफत कुंडली', 'कुंडली, दशा, साडेसाती आणि २४ महिन्यांचा वेळ-नकाशा'] },
+  { id: 'report', price: '₹299', en: ['Exam and career timing report', 'Exam-year windows, strengths, risks, study routine and remedies, as a written report'], mr: ['परीक्षा व करिअर वेळ अहवाल', 'परीक्षा-वर्षाचे अनुकूल काळ, बलस्थाने, धोके, अभ्यास-दिनक्रम आणि उपाय, लेखी अहवालात'] },
+  { id: 'year', price: '₹999', unit: 'per_year', hi: true, en: ['Aspirant year plan', 'Monthly transit check-ins, 10 questions a month, 21-day discipline programmes and WhatsApp reminders'], mr: ['परीक्षार्थी वार्षिक योजना', 'मासिक गोचर आढावा, दरमहा १० प्रश्न, २१ दिवसांचे शिस्त कार्यक्रम आणि व्हॉट्सॲप आठवणी'] },
+  { id: 'human', price: '₹1,499', en: ['Human-reviewed reading', 'Your report checked by a senior astrologer, plus a 30-minute call'], mr: ['तज्ज्ञांनी तपासलेले भाकीत', 'ज्येष्ठ ज्योतिषींनी तपासलेला अहवाल आणि ३० मिनिटांचा कॉल'] },
+  { id: 'prog', price: '₹199', unit: 'each', en: ['21-day practice programmes', 'Daily mantra audio, a habit tracker and reminders for one planet'], mr: ['२१ दिवसांचे साधना कार्यक्रम', 'एका ग्रहासाठी रोजचा मंत्र-ऑडिओ, सवयींचा ट्रॅकर आणि आठवणी'] }
+];
+const SAMPLE = { name: '', dob: '2000-08-15', tob: '06:30', notime: false, place: 'Pune', exam: 'upsc', lat: '', lon: '', tz: '5.5' };
+const EXAM_DAYS = { upsc: [new Date(2027, 4, 23), new Date(2027, 7, 20)] };
+
+let lang = 'en', M = null, isSample = true, who = '', sample = null, aiCtl = null, exam = 'upsc', selMonth = 0;
+try { if (localStorage.getItem('gp-lang') === 'mr') lang = 'mr'; } catch (e) {}
+const tr = k => (UI[lang][k] !== undefined ? UI[lang][k] : UI.en[k]);
+const NN = () => GPCore.N[lang];
+
+function fillPlaces() {
+  const sel = $('#place'), keep = sel.value;
+  const opt = (v, t) => '<option value="' + escA(v) + '">' + esc(t) + '</option>';
+  const group = g => PLACES.filter(p => p[0] === g).map(p => opt(p[1], lang === 'mr' ? p[2] : p[1])).join('');
+  sel.innerHTML = '<optgroup label="' + esc(tr('g_m')) + '">' + group('m') + '</optgroup><optgroup label="' + esc(tr('g_i')) + '">' + group('i') + '</optgroup><optgroup label="' + esc(tr('g_o')) + '">' + opt('other', tr('other')) + '</optgroup>';
+  if (keep) sel.value = keep;
+}
+function applyText() {
+  document.documentElement.lang = lang === 'mr' ? 'mr' : 'en';
+  document.querySelectorAll('[data-t]').forEach(el => { el.textContent = D(tr(el.dataset.t)); });
+  document.querySelectorAll('[data-ph]').forEach(el => { el.placeholder = tr(el.dataset.ph); });
+  $('#chips').innerHTML = tr('chips').map((c, i) => '<button type="button" class="chip" data-c="' + i + '">' + esc(c) + '</button>').join('');
+  $('#lang-en').setAttribute('aria-pressed', lang === 'en'); $('#lang-mr').setAttribute('aria-pressed', lang === 'mr');
+  fillPlaces(); renderPlans();
+  if (M) render();
+}
+function setForm(v) {
+  $('#name').value = v.name || ''; $('#dob').value = v.dob; $('#tob').value = v.tob; $('#notime').checked = !!v.notime; $('#tob').disabled = !!v.notime;
+  $('#place').value = v.place; $('#exam').value = v.exam || 'upsc'; $('#lat').value = v.lat || ''; $('#lon').value = v.lon || ''; $('#tz').value = v.tz || '5.5';
+  $('#coords').hidden = v.place !== 'other';
+}
+function getForm() {
+  return { name: $('#name').value.trim(), dob: $('#dob').value, tob: $('#tob').value, notime: $('#notime').checked, place: $('#place').value, exam: $('#exam').value, lat: $('#lat').value, lon: $('#lon').value, tz: $('#tz').value };
+}
+function toInput(v) {
+  const d = /^(\d{4})-(\d{2})-(\d{2})$/.exec(v.dob || ''); if (!d) return null;
+  const t = v.notime ? ['', '12', '00'] : /^(\d{2}):(\d{2})/.exec(v.tob || ''); if (!t) return null;
+  let lat, lon, off = 330;
+  if (v.place === 'other') { lat = parseFloat(v.lat); lon = parseFloat(v.lon); off = Math.round(parseFloat(v.tz) * 60); if (!isFinite(lat) || !isFinite(lon) || !isFinite(off) || Math.abs(lat) > 66) return null; }
+  else { const p = PLACES.find(x => x[1] === v.place); if (!p) return null; lat = p[3]; lon = p[4]; }
+  return { y: +d[1], m: +d[2], d: +d[3], hh: +t[1], mm: +t[2], offsetMin: off, lat: lat, lon: lon, timeUnknown: !!v.notime };
+}
+function run(v, sampleChart) {
+  if (typeof Astronomy === 'undefined' || typeof GP === 'undefined') { $('#status').textContent = tr('err_lib'); return; }
+  const inp = toInput(v); if (!inp) { $('#status').textContent = tr('err_input'); return; }
+  try {
+    M = GPCore.model(inp, new Date()); isSample = sampleChart; who = v.name; exam = v.exam;
+    render(); $('#status').textContent = sampleChart ? '' : tr('done');
+  } catch (e) { $('#status').textContent = tr('err_input'); }
+}
+
+// ---------- rendering ----------
+const HC = { 1: [200, 100], 2: [100, 40], 3: [40, 100], 4: [100, 200], 5: [40, 300], 6: [100, 360], 7: [200, 300], 8: [300, 360], 9: [360, 300], 10: [300, 200], 11: [360, 100], 12: [300, 40] };
+const SN = { 1: [200, 188], 2: [100, 90], 3: [84, 104], 4: [182, 204], 5: [81, 304], 6: [100, 322], 7: [200, 224], 8: [300, 322], 9: [318, 304], 10: [218, 204], 11: [318, 104], 12: [300, 90] };
+function kundli() {
+  const n = NN(), P = M.P, labels = {};
+  for (let h = 1; h <= 12; h++) labels[h] = [];
+  if (!M.moonOnly) labels[1].push({ t: (lang === 'mr' ? 'लग्न ' : 'Asc ') + Math.floor(M.ch.asc % 30) + '°', asc: true });
+  GP.PLANETS.forEach(p => { labels[P[p].h].push({ t: n.abbr[p] + ' ' + Math.floor(P[p].deg) + '°' + (P[p].retro && p !== 'Rahu' && p !== 'Ketu' ? (lang === 'mr' ? 'व' : 'R') : '') }); });
+  let s = '<svg viewBox="0 0 400 400" role="img" aria-label="' + esc(tr('r_title')) + '"><rect x="1" y="1" width="398" height="398" class="k-line"/><path class="k-line" d="M1 1L399 399M399 1L1 399M200 1L399 200L200 399L1 200Z"/>';
+  for (let h = 1; h <= 12; h++) {
+    const sign = (M.L + h - 1) % 12 + 1;
+    s += '<text class="k-sign" x="' + SN[h][0] + '" y="' + SN[h][1] + '" text-anchor="middle">' + D(sign) + '</text>';
+    const L = labels[h], c = HC[h], lh = L.length > 3 ? 16 : 19, fs = L.length > 3 ? 14 : 16;
+    L.forEach((x, i) => { const y = c[1] - (L.length - 1) * lh / 2 + i * lh + 4; s += '<text class="' + (x.asc ? 'k-asc' : 'k-pl') + '" x="' + c[0] + '" y="' + y.toFixed(1) + '" text-anchor="middle" style="font-size:' + fs + 'px">' + esc(x.t) + '</text>'; });
+  }
+  $('#kundli').innerHTML = s + '</svg>';
+  $('#cap-who').textContent = isSample ? tr('cap_sample') : tr('cap_yours') + (who ? ': ' + who : '');
+}
+function tiles() {
+  const n = NN(), P = M.P, C = GPCore, ch = M.ch, now = M.now;
+  const until = d => lang === 'mr' ? C.fmtDate(d, 'mr') + ' पर्यंत' : 'until ' + C.fmtDate(d, 'en');
+  const sade = M.sade.now ? [tr('sade_now'), until(M.sade.now.end)] : M.sade.next ? [tr('sade_next'), C.fmtDate(M.sade.next.start, lang)] : [tr('sade_none'), ''];
+  const T = [
+    [tr('t_lagna'), M.moonOnly ? '—' : n.signs[ch.lagna] + ' ' + C.deg(ch.asc % 30), M.moonOnly ? tr('fromMoon') : n.naks[GP.nak(ch.asc).i]],
+    [tr('t_moon'), n.signs[ch.moonSign], C.deg(P.Moon.deg)],
+    [tr('t_nak'), n.naks[P.Moon.nak.i], tr('pada') + ' ' + P.Moon.nak.pada],
+    [tr('t_period'), now ? n.planets[now.md.lord] + ' / ' + n.planets[now.ad.lord] : '—', now ? until(now.ad.end) : ''],
+    [tr('t_sade'), sade[0], sade[1]]
+  ];
+  $('#tiles').innerHTML = T.map(t => '<div class="tile"><small>' + esc(t[0]) + '</small><b>' + esc(t[1]) + '</b><span>' + esc(t[2]) + '</span></div>').join('');
+  $('#ptable tbody').innerHTML = GP.PLANETS.map(p => {
+    const x = P[p], notes = [];
+    if (x.retro && p !== 'Rahu' && p !== 'Ketu') notes.push(tr('n_retro')); if (x.combust) notes.push(tr('n_combust')); if (x.dignity) notes.push(tr('n_' + x.dignity));
+    return '<tr><td><b>' + esc(n.planets[p]) + '</b>' + (notes.length ? '<br>' + notes.map(t => '<span class="tag">' + esc(t) + '</span>').join('') : '') + '</td><td>' + esc(n.signs[x.sign] + ' ' + C.deg(x.deg)) + '</td><td>' + esc(x.h) + '</td><td>' + esc(n.naks[x.nak.i] + ' (' + x.nak.pada + ')') + '</td></tr>';
+  }).join('');
+}
+function timing() {
+  const n = NN(), C = GPCore, top = C.best(M)[0];
+  $('#tm-title').textContent = D(top ? (top.lighter ? tr('tm_light') : tr('tm_best')) + C.range(M, top, lang) : tr('tm_steady'));
+  const marks = exam === 'upsc' ? EXAM_DAYS.upsc : [];
+  $('#strip').innerHTML = M.months.map((m, i) => {
+    const d = m.date, isExam = marks.some(e => e.getFullYear() === d.getFullYear() && e.getMonth() === d.getMonth());
+    const yr = i === 0 || d.getMonth() === 0 ? d.getFullYear() : '';
+    return '<button type="button" class="cell" data-i="' + i + '" aria-pressed="false" aria-label="' + esc(C.fmtMonth(d, lang) + ', ' + tr('lv_' + m.level)) + '"><i class="' + m.level + (isExam ? ' exam' : '') + '"></i><span>' + esc(n.months[d.getMonth()]) + '</span><small>' + esc(yr) + '</small></button>';
+  }).join('');
+  showMonth(selMonth);
+  $('#exam-note').textContent = marks.some(e => e >= M.start && e < M.end) ? D(tr('exam_upsc')) : '';
+  bars();
+}
+const SHORT = { en: ['Ari', 'Tau', 'Gem', 'Can', 'Leo', 'Vir', 'Lib', 'Sco', 'Sag', 'Cap', 'Aqu', 'Pis'], mr: ['मेष', 'वृष', 'मिथु', 'कर्क', 'सिंह', 'कन्या', 'तूळ', 'वृश्चि', 'धनु', 'मकर', 'कुंभ', 'मीन'] };
+function bars() {
+  const n = NN(), C = GPCore, total = M.end - M.start, H = tr('hAbbr');
+  const pct = s => Math.max(0, (Math.min(s.end, M.end) - Math.max(s.start, M.start)) / total * 100);
+  const tw = t => t.replace(/[ऀ-ःऺ-ॏ॑-ॗॢॣ]/g, '').length * (lang === 'mr' ? 8.5 : 7.2) + 14;
+  const segW = Math.max(120, $('#bars').clientWidth - 115), fit = (opts, w) => opts.find(t => tw(t) <= w) || '';
+  const rows = ['Saturn', 'Jupiter', 'Rahu'].map(b => [tr('b_' + b), M.spans[b].map(s => { const h = M.houseOf(s.sign);
+    return [[n.signs[s.sign] + ' · ' + H + h, SHORT[lang][s.sign] + ' ' + H + h, H + h], pct(s), C.fmtDate(s.start < M.start ? M.start : s.start, lang) + ' – ' + C.fmtDate(s.end, lang) + ' · ' + n.signs[s.sign] + ' · ' + tr('house') + ' ' + h]; })]);
+  rows.push([tr('b_dasha'), M.ads.map(a => [[n.planets[a.lord], n.abbr[a.lord]], pct(a), n.planets[a.md] + ' / ' + n.planets[a.lord] + ' · ' + C.fmtDate(a.start, lang) + ' – ' + C.fmtDate(a.end, lang)])]);
+  $('#bars').innerHTML = rows.map(r => '<div class="bar"><b>' + esc(r[0]) + '</b><div class="seg">' + r[1].filter(s => s[1] > 0.2).map(s => '<span style="width:' + s[1].toFixed(2) + '%" title="' + esc(s[2]) + '">' + esc(fit(s[0], s[1] / 100 * segW)) + '</span>').join('') + '</div></div>').join('');
+}
+function showMonth(i) {
+  const m = M && M.months[i]; if (!m) return; selMonth = i;
+  document.querySelectorAll('#strip .cell').forEach(c => c.setAttribute('aria-pressed', String(+c.dataset.i === i)));
+  const pos = m.f.filter(f => !f.neg).map(f => GPCore.reason(f, lang)), neg = m.f.filter(f => f.neg).map(f => GPCore.reason(f, lang)), parts = [];
+  if (pos.length) parts.push(tr('md_plus') + pos.join('; '));
+  if (neg.length) parts.push(tr('md_minus') + neg.join('; '));
+  $('#m-detail').textContent = D(GPCore.fmtMonth(m.date, lang) + ' · ' + tr('lv_' + m.level) + '. ' + (parts.length ? parts.join('. ') + '.' : tr('md_none')));
+}
+let lastReading = null;
+function reading() {
+  const R = GPCore.reading(M, lang); lastReading = R;
+  $('#r-str').innerHTML = R.strengths.map(t => '<li>' + esc(t) + '</li>').join('');
+  $('#r-tim').innerHTML = R.timing.map(t => '<li>' + esc(t) + '</li>').join('');
+  $('#r-rem').innerHTML = R.remedies.map(r => '<article><h3>' + esc(r.planet) + '</h3><p><b>' + esc(tr('rm_habit')) + ':</b> ' + esc(r.habit) + '</p><p><b>' + esc(tr('rm_mantra')) + ':</b> ' + esc(r.mantra) + '</p><p><b>' + esc(tr('rm_give')) + ':</b> ' + esc(r.give) + '</p></article>').join('');
+  $('#r-notes').innerHTML = R.notes.map(t => '<li>' + esc(t) + '</li>').join('');
+  return R;
+}
+function render() { kundli(); tiles(); reading(); timing(); }
+function renderPlans() {
+  $('#plan-list').innerHTML = PLANS.map(p => {
+    const t = p[lang], unit = p.unit ? ' <small>' + esc(tr(p.unit)) + '</small>' : '';
+    let cta;
+    if (p.id === 'free') cta = '<a class="btn" href="#top">' + esc(tr('cta_free')) + '</a>';
+    else if (WHATSAPP) cta = '<a class="btn" href="https://wa.me/' + encodeURIComponent(WHATSAPP) + '?text=' + encodeURIComponent('GrahaPath: ' + p.en[0]) + '">' + esc(tr('cta_wa')) + '</a>';
+    else cta = '<span class="small" style="opacity:.8">' + esc(tr('cta_soon')) + '</span>';
+    return '<article class="plan' + (p.hi ? ' hi' : '') + '">' + (p.hi ? '<span class="note">' + esc(tr('rec')) + '</span>' : '') + '<h3>' + esc(t[0]) + '</h3><div class="price">' + esc(p.price) + unit + '</div><p>' + esc(t[1]) + '</p>' + cta + '</article>';
+  }).join('');
+}
+
+// ---------- events ----------
+$('#lang-en').addEventListener('click', () => { lang = 'en'; try { localStorage.setItem('gp-lang', 'en'); } catch (e) {} applyText(); });
+$('#lang-mr').addEventListener('click', () => { lang = 'mr'; try { localStorage.setItem('gp-lang', 'mr'); } catch (e) {} applyText(); });
+$('#place').addEventListener('change', () => { $('#coords').hidden = $('#place').value !== 'other'; });
+$('#notime').addEventListener('change', () => { $('#tob').disabled = $('#notime').checked; });
+$('#birth').addEventListener('submit', e => {
+  e.preventDefault(); const v = getForm();
+  if (!toInput(v)) { $('#status').textContent = tr('err_input'); return; }
+  try { localStorage.setItem('gp-input', JSON.stringify(v)); } catch (err) {}
+  run(v, false);
+  if (matchMedia('(max-width: 899px)').matches) $('#kundli').scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+});
+$('#exam').addEventListener('change', () => { exam = $('#exam').value; if (M) timing(); });
+const barsRO = new ResizeObserver(() => { if (M) bars(); }); barsRO.observe($('#bars'));
+$('#strip').addEventListener('click', e => { const c = e.target.closest('.cell'); if (c) showMonth(+c.dataset.i); });
+$('#chips').addEventListener('click', e => { const b = e.target.closest('.chip'); if (b) { $('#q').value = tr('chips')[+b.dataset.c]; $('#q').focus(); } });
+$('#forget').addEventListener('click', () => { try { localStorage.removeItem('gp-input'); } catch (e) {} setForm(SAMPLE); run(SAMPLE, true); });
+$('#copy').addEventListener('click', async () => {
+  if (!lastReading) return;
+  const R = lastReading, text = [tr('rd_strengths'), ...R.strengths.map(t => '• ' + t), '', tr('rd_timing'), ...R.timing.map(t => '• ' + t), '', tr('rd_remedies'), ...R.remedies.map(r => '• ' + r.planet + ': ' + r.habit + ' ' + r.mantra + '. ' + r.give + '.'), '', ...R.notes].join('\n');
+  try { await navigator.clipboard.writeText(D(text)); $('#copy-msg').textContent = tr('copied'); } catch (e) { $('#copy-msg').textContent = tr('copyFail'); }
+});
+function buildPrompt(q) {
+  const data = GPCore.aiData(M), R = GPCore.reading(M, 'en');
+  return 'You are the Vedic astrologer for GrahaPath, a service for competitive-exam aspirants. Use only the chart data below; it was calculated with an ephemeris, so never recalculate or invent positions, degrees or dates.\n' +
+    'Answer the question first in two or three sentences. Then explain why, naming the specific placements, dasha periods and transit dates from the data. Then give timing windows and practical remedies: habits first, then a mantra with its day; gemstones only as optional with an in-person check.\n' +
+    'Rules: never predict failure, death, illness, accidents or divorce as certain, and never promise exam results; for health, describe tendencies only and suggest a doctor; no investment or lottery tips; if the person mentions self-harm or a crisis, stop the reading, respond with care and share Tele-MANAS 14416 (India, free, 24x7). Be warm, plain and specific, without fear. Keep it under 300 words, use short paragraphs and no markdown symbols.\n' +
+    'Write the whole answer in ' + (lang === 'mr' ? 'Marathi (Devanagari script)' : 'English') + ' and end with: ' + (lang === 'mr' ? '"हे भाकीत केवळ चिंतन आणि मार्गदर्शनासाठी आहे."' : '"This reading is for reflection and guidance only."') + '\n\n' +
+    'Target exam: ' + exam + '\nCHART DATA:\n' + JSON.stringify(data) + '\n\nRULE-BASED SUMMARY:\n' + R.strengths.concat(R.timing).join('\n') + '\n\nQUESTION:\n' + q;
+}
+$('#ask-go').addEventListener('click', async () => {
+  const q = $('#q').value.trim(); if (!q || !M || !sample) return;
+  if (aiCtl) aiCtl.abort(); aiCtl = new AbortController();
+  const out = $('#ai-out'), btn = $('#ask-go'); out.textContent = tr('thinking'); btn.disabled = true;
+  const clean = t => String(t).replace(/\*\*/g, '').replace(/^#+\s*/gm, '');
+  try {
+    const r = await sample(buildPrompt(q), { onText: ({ text }) => { out.textContent = clean(text); }, signal: aiCtl.signal, modelTier: 'default', cache: false });
+    out.textContent = clean(r.text);
+  } catch (e) {
+    if (e && e.code === 'not_granted') { $('#ask').hidden = true; out.textContent = ''; }
+    else if (e && e.name === 'AbortError') {}
+    else out.textContent = (e && e.text ? clean(e.text) + '\n\n' : '') + (e && e.code === 'rate_limited' ? tr('aiBusy') : tr('aiError'));
+  } finally { btn.disabled = false; }
+});
+
+// ---------- start ----------
+applyText();
+let saved = null;
+try { saved = JSON.parse(localStorage.getItem('gp-input') || 'null'); } catch (e) {}
+if (saved && toInput(saved)) { setForm(saved); run(saved, false); } else { setForm(SAMPLE); run(SAMPLE, true); }
+(async () => {
+  for (let k = 0; k < 10 && !(window.claude && window.claude.use); k++) await new Promise(r => setTimeout(r, 500));
+  try {
+    if (!window.claude || !window.claude.use) return;
+    const s = await window.claude.use('sample');
+    if (s) { sample = s; $('#ask').hidden = false; }
+  } catch (e) {}
+})();
+}
+</script>
+</body>
+</html>
